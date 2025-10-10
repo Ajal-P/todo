@@ -28,3 +28,8 @@
 +defaults/win-64::django-5.2-py312haa95532_0
 +defaults/win-64::sqlparse-0.5.2-py312haa95532_0
 # update specs: ['django']
+==> 2025-09-27 14:23:18 <==
+# cmd: C:\ProgramData\anaconda3\Scripts\conda-script.py install --yes --json --force-reinstall --prefix D:\1. PROJECT\2. ToDo\todoenv git
+# conda version: 24.11.3
++defaults/win-64::git-2.51.0-haa95532_0
+# update specs: ['git']
